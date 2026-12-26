@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Age calculator</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Age calculator</h1>
+  <div class="fields">
+    <label>Date of birth<input type="date" id="dob"></label>
+    <label>Age on<input type="date" id="on"></label>
+  </div>
+  <p id="error" role="alert"></p>
+  <section class="leaf" aria-live="polite">
+    <div class="band" id="born">Your age</div>
+    <div class="body">
+      <span id="years">–</span>
+      <p id="unit">years</p>
+      <p id="rest">Enter your date of birth.</p>
+    </div>
+  </section>
+  <div id="details" hidden>
+    <section>
+      <p id="next"></p>
+      <progress id="bar" max="1" value="0" aria-label="Progress to next birthday"></progress>
+      <p class="note" id="leap"></p>
+    </section>
+    <dl>
+      <div><dt>Total months</dt><dd id="tm"></dd></div>
+      <div><dt>Total weeks</dt><dd id="tw"></dd></div>
+      <div><dt>Total days</dt><dd id="td"></dd></div>
+      <div><dt>Total hours (approximately)</dt><dd id="th"></dd></div>
+    </dl>
+  </div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

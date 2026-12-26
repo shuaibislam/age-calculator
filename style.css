@@ -1,0 +1,25 @@
+:root{--bg:#e8d9b5;--card:#f5ead0;--ink:#3d2e1f;--muted:#665237;--line:#c9b285;--accent:#8a4b22;--band:#d9c08c;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font:1rem/1.5 "Bricolage Grotesque",system-ui,sans-serif;padding:1.5rem 1rem 2.5rem}
+main{max-width:28rem;margin:auto;display:grid;grid-template-columns:minmax(0,1fr);gap:1.25rem}
+h1{font-size:1.75rem;font-weight:800;line-height:1.2}
+.fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(11rem,1fr));gap:.75rem}
+label{display:grid;gap:.25rem;font-weight:600;min-width:0}
+input{display:block;width:100%;min-width:0;min-height:3rem;padding:.5rem .75rem;font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:.5rem}
+input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.leaf{position:relative;margin-top:.5rem;background:var(--card);border-radius:.75rem .75rem .25rem .25rem;text-align:center;box-shadow:0 .3rem 0 -.05rem var(--card),0 .35rem 0 var(--line),0 .65rem 0 -.3rem var(--card),0 .7rem 0 -.25rem var(--line)}
+.band{background:var(--band);color:var(--ink);padding:.9rem 1rem .6rem;border-radius:.75rem .75rem 0 0;font-weight:600}
+.leaf::before,.leaf::after{content:"";position:absolute;top:-.6rem;width:.7rem;height:1.4rem;border-radius:1rem;background:#7a5a36;left:22%}
+.leaf::after{left:auto;right:22%}
+.body{padding:1rem 1rem 1.5rem}
+#years{display:block;font-size:clamp(6rem,36vw,9.5rem);font-weight:800;line-height:1;font-variant-numeric:tabular-nums}
+#unit{font-size:1.25rem;font-weight:600}
+#rest,.note,dt{color:var(--muted)}
+#error{color:#b3263d;font-weight:600}
+#error:empty,.note:empty{display:none}
+#details{display:grid;gap:1.25rem;margin-top:.5rem}
+#details[hidden]{display:none}
+progress{display:block;width:100%;height:.6rem;margin-top:.6rem;accent-color:var(--accent)}
+dl div{display:flex;justify-content:space-between;gap:1rem;padding:.6rem 0;border-bottom:1px solid var(--line)}
+dd{font-weight:600;font-variant-numeric:tabular-nums}
